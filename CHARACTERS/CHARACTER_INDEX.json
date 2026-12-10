@@ -1,0 +1,80 @@
+{
+  "project": "The Broken Dantian: Rise of the Forgotten",
+  "canon_policy": "Only explicitly approved characters and details are canon.",
+  "characters": [
+    {
+      "id": "PROTAGONIST",
+      "name": "Shen Kai",
+      "role": "Male protagonist",
+      "status": "Core concept established; working name used in Chapter 1 draft; final identity/design pending author review",
+      "canon_notes": [
+        "Childhood cultivation prodigy",
+        "Dantian damaged around age 10-12 through family intrigue",
+        "Parents are dead; their deaths are a long-running mystery",
+        "Balanced personality: intelligent, kind, ambitious, sometimes impulsive, learns from mistakes"
+      ]
+    },
+    {
+      "id": "ARTIFACT_SPIRIT_FEMALE",
+      "name": null,
+      "role": "Female spirit associated with an artifact",
+      "status": "Core concept established; identity and design pending",
+      "canon_notes": [
+        "Only protagonist can see and hear her",
+        "Manhua readers can see her",
+        "Independent personality, memories, secrets, and motivations",
+        "Has limitations and cannot solve every problem or grant instant power"
+      ]
+    },
+    {
+      "id": "QIN_LAN",
+      "name": "Qin Lan",
+      "role": "Household caretaker figure",
+      "status": "Working supporting-character name used in Chapter 1 draft; exact relationship and identity pending",
+      "canon_notes": [
+        "Looks after daily household needs in the Chapter 1 draft",
+        "Exact kinship, history and long-term role not established"
+      ]
+    },
+    {
+      "id": "ZHOU_BO",
+      "name": "Zhou Bo",
+      "role": "Ferry worker",
+      "status": "Working supporting-character name used in Chapter 1 draft",
+      "canon_notes": [
+        "Works at the local ferry landing",
+        "Knowledge limited to practical river and ferry conditions"
+      ]
+    },
+    {
+      "id": "HAN_YU",
+      "name": "Han Yu",
+      "role": "Repairer",
+      "status": "Working supporting-character name used in Chapter 1 draft",
+      "canon_notes": [
+        "Handles local repair work and recognizes damaged timber"
+      ]
+    },
+    {
+      "id": "WEI_LIN",
+      "name": "Wei Lin",
+      "role": "Messenger",
+      "status": "Working supporting-character name used in Chapter 1 draft",
+      "canon_notes": [
+        "Carries the embankment inspection notice",
+        "Does not control or interpret the official measurements"
+      ]
+    },
+    {
+      "id": "SHEN_RUI",
+      "name": "Shen Rui",
+      "role": "Senior household decision-maker",
+      "status": "Working name introduced in Chapter 2 draft; exact kinship, authority source and long-term identity pending",
+      "canon_notes": [
+        "Oversees household accounts and shared-resource decisions",
+        "Values stability and asks for practical costs and conditions",
+        "No culpability or knowledge concerning the protagonist's injury or parents' deaths established"
+      ]
+    }
+  ]
+}
